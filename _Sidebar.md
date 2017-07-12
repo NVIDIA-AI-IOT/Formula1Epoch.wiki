@@ -1,3 +1,3 @@
 Formula1Epoch
 
-Self-driving car trained with deep learning
+The self-driving car trained with deep learning
