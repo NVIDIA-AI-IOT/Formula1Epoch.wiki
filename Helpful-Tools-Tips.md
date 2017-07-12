@@ -29,6 +29,7 @@ To exit out of a forever loop using ctrl+c
         exit(1);
     }
 
+    // Main function
     int main(int argc,char** argv)
     {
 
