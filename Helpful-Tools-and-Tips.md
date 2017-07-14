@@ -28,7 +28,7 @@ To exit out of a forever loop using ctrl+c
     // Exit function
     void ctrlc_exit(int signal){
         printf("Exiting from signal: %d", signal);
-        exit(1);
+        exit(0);
     }
 
     // Main function
