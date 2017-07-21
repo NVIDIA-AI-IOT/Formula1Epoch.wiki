@@ -1,6 +1,6 @@
 # Working Demos
 
-#### Firstly, ensure that you're cloning Formula1Epoch into the home directory, for compilation to properly work
+#### Firstly, ensure that you're cloning Formula1Epoch into the home directory for compilation to properly work
 
 ## SteerNet Demo
 SteerNet runs two sub-networks, one for evaluating image data and one for evaluating LIDAR data, and then combines the result to output a joystick value to steer the car.
