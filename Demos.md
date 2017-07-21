@@ -33,5 +33,5 @@ Within the detectnet-console.cpp file, you will see a lot of interfacing with CU
 If you want to run ./detectnet-console and have it use the current camera (without running ./detectnet-camera, as it has the bug of displaying images upside down) run camera.py in the same directory, which takes images and saves them to a buffer. Note: This is not part of the demo, just an added option in case you want to see real time detection.
 To run PeopleNet part of the *demo*, run showvid.py to show the demo frames, then detectNetRun.py, and finally showPeep.py to display the image of the detected people. 
 
-### Handling of file exchange
+### Handling of File Exchange
 The different files all span different languages and run as separate processes at the same time. Thus, it is advisable to add the " &" suffix at the end of running each file sequentially in a terminal. Preferably, assuming your system has power to spare, run each file in a separate terminal so they're easy to monitor. Each of the files save/load images from the same memory buffer to create an efficient system that circumvents the need for the exchange of images through ROS or protobuf.
