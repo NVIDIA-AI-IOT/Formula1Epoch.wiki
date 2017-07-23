@@ -18,3 +18,4 @@ In our project specifically, we had issues with running this process concurrentl
 
 Start-up and shutdown take a lot of time, up to a full second, so beware of that, especially if your task is heavily reliant on time. The time is also quite inconsistent.
 
+PyCaffe is highly discouraged, especially if using a Jetson. Installing the dependencies is a pain, as opposed to the Caffe C++ library. Along with that, from our experience, the language is quite buggy and proper documentation is a bit hard to find. Till the support for PyCaffe is increased, we strongly encourage using Caffe in C++, or switching to another language.
