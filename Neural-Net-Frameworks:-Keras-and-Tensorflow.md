@@ -19,5 +19,30 @@ We recommend you follow this tutorial: https://syed-ahmed.gitbooks.io/nvidia-jet
 
 Our network is inspired by this steering [autopilot](https://wroscoe.github.io/keras-lane-following-autopilot.html) tutorial from the DonkeyCar DIY racecar model. They built a simple convolutional neural network, which we took inspiration from for our own work. We heavily changed the concept behind it for our own work, adding different layers with different outputs to create our final network. In <one of the> branches, you will find all the different networks we created and tested. 
 
-### The Image Network
-We ended up using the <> layer CNN with a fully-connected dense layer and a tangent-inverse output neuron that corresponded to a turn value between -1 and 1 for our 
+## SteerNet
+
+SteerNet is a compilation of a simple convolution neural network, or [CNN](http://cs231n.github.io/convolutional-networks/) that takes in image data, and another simpler fully connected network which takes in LiDAR data. The subnetworks are concatenated together using a sort of 'compilation network', which is composed of the outputs of the subnetworks. The output of this concatenation is a joystick turn value from -1 to 1.
+
+### The Image Subnetwork
+
+We ended up using the <> layer CNN with a fully-connected dense layer and a tangent-inverse output neuron that corresponded to a turn value between -1 and 1 in the RACECAR. We trained using about <> images with associated joystick values, and experimented with different CNNs to get our final neural network.
+
+### The LiDAR Subnetwork
+
+Much like the previous image subnetwork, we used many thousands of LiDAR data instances and matched them with the joystick values. Again, the output was supposed to be the joystick values
+
+### Concatenation
+
+Using a separate dataset, we concatenated these joystick output values, both LiDAR and Image, on a final network. We knew each subnetwork would be slightly off, and that it's hard otherwise to use both the types of inputs in one large network together. Thus, we created a neural network to essentially make weights via which based on a separate training data set, which goes through the subnetworks, creates inputs of supposed joystick values via lidar and image, and then gives a singular joystick output.
+
+### Getting Data
+
+In the data collection branch, you'll see that we have a tool for capturing images and recording the image timestamp in a text file, along with getting data from a joystick that is formatted with a timestamp. The LiDAR data is captured in close to the same way. This way, you can get thousands of instances of data just by driving around! 
+
+### Training
+
+To train the network, you just go into helperfunctions.py and the steernet python files and ensure that your paths to the directory with your images, LiDAR text files, joystick text files, etc. are correct. Then, you can edit train.sh, a script, to only run the steernet files you want to run. Then just enter ./train.sh in a terminal, and you should be good to go with training!
+
+#### Issues
+
+Usually related to the GPU not being accessible. Make sure you have appropriate NVIDIA drivers installed. Also, ensure that the .h5 files properly save.
