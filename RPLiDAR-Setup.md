@@ -14,8 +14,10 @@ If there are any issues regarding permission on this line in getKernelSources.sh
 
 Instead of running this code follow these steps:
 
-1. In Files, go to Computer > proc, open up config.gz, and open config in gedit.
-2. In terminal, type in:
+1. In Files, go to Computer > proc
+2. Open up config.gz and then, config in gedit.
+3. In terminal, type in:
+
 (For TX1)
 
     cd /usr/src/kernel
@@ -26,4 +28,4 @@ Instead of running this code follow these steps:
     cd /usr/src/kernel/kernel-4.4
     sudo gedit .config
 
-3. Another gedit window should pop up. Copy everything from the config file from config.gz to the .config file and save it. Then, continue on the next line.
+4. Another gedit window should pop up. Copy everything from the config file from config.gz to the .config file and save it. Then, continue on the next line.
