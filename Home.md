@@ -9,7 +9,7 @@
 * Data Collection
 * Our Data
 
-**[Helpful Tools and Tips](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Home)**
+**[Helpful Tools and Tips](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Helpful-Tools-and-Tips)**
 * Problems we faced
 * Common problems & fixes
 * Code snippets
