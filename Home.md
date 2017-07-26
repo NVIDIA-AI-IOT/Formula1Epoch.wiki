@@ -14,7 +14,7 @@
 * Common problems & fixes
 * Code snippets
 
-**[Networks](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Home)**
+**[Networks](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Networks)**
 * PeopleNet
 * SteerNet
 * NavNet
