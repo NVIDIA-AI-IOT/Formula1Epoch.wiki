@@ -1,6 +1,19 @@
 # Keras
 
 [Keras](https://keras.io/) is a user-friendly API and framework we found that's built on top of Google's [Tensorflow](https://www.tensorflow.org/), or alternatively the [Theano](http://deeplearning.net/software/theano/) library. We found that it's really easy to create networks, debug them, and deploy them at quite a high level. Transfer learning is also made easy by the ability to save and load pre-trained 'h5' models. We found that at a lower level, however, and especially for advanced programmers, Tensorflow might be better for fine-tuning.
+### Changing Keras Backend
+
+You can find the Keras configuration file at `$HOME/.keras/keras.json`. **Note:**If this file does not exist, you can create it. A default configuration file looks like:
+
+    {
+        "image_data_format": "channels_last",
+        "epsilon": 1e-07,
+        "floatx": "float32",
+        "backend": "tensorflow"
+    }
+
+By changing backend, you can switch between using Tensorflow and Theano.
+
 
 ## Installation + Dependencies
 
