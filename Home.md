@@ -17,4 +17,4 @@
 **[Networks](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Networks)**
 * PeopleNet
 * SteerNet
-* NavNet
+* Navigation
