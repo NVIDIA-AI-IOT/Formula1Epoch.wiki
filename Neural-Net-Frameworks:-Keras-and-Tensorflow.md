@@ -30,7 +30,7 @@ We recommend you follow this tutorial: https://syed-ahmed.gitbooks.io/nvidia-jet
 
 ## Our Network in Keras
 
-Our network is inspired by this steering [autopilot](https://wroscoe.github.io/keras-lane-following-autopilot.html) tutorial from the DonkeyCar DIY racecar model. They built a simple convolutional neural network, which we took inspiration from for our own work. We heavily changed the concept behind it for our own work, adding different layers with different outputs to create our final network. In <one of the> branches, you will find all the different networks we created and tested. 
+Our network is inspired by this steering [autopilot](https://wroscoe.github.io/keras-lane-following-autopilot.html) tutorial from the DonkeyCar DIY racecar model. They built a simple convolutional neural network, which we took inspiration from for our own work. We heavily changed the concept behind it for our own work, adding different layers with different outputs to create our final network. In the trainNew branch, you will find all the different networks we created and tested. 
 
 ## SteerNet
 
@@ -38,23 +38,19 @@ SteerNet is a compilation of a simple convolution neural network, or [CNN](http:
 
 ### The Image Subnetwork
 
-We ended up using the <> layer CNN with a fully-connected dense layer and a tangent-inverse output neuron that corresponded to a turn value between -1 and 1 in the RACECAR. We trained using about <> images with associated joystick values, and experimented with different CNNs to get our final neural network.
+We ended up using the 6 layer, 64 kernel per layer, CNN with a fully-connected dense layer and a tangent-inverse output neuron that corresponded to a turn value between -1 and 1 in the RACECAR. We trained using about 20000 images total with associated joystick values, and experimented with different CNNs to get our final neural network.
 
 ### The LiDAR Subnetwork
 
-Much like the previous image subnetwork, we used many thousands of LiDAR data instances and matched them with the joystick values. Again, the output was supposed to be the joystick values
+Much like the previous image subnetwork, we used many thousands of LiDAR data instances and matched them with the joystick values. Again, the output was supposed to be the joystick values. The network we chose to use is mainly a 3 layer 1 dimensional CNN with a dense layer which then converges to a single joystick output.
 
 ### Concatenation
 
-Using a separate dataset, we concatenated these joystick output values, both LiDAR and Image, on a final network. We knew each subnetwork would be slightly off, and that it's hard otherwise to use both the types of inputs in one large network together. Thus, we created a neural network to essentially make weights via which based on a separate training data set, which goes through the subnetworks, creates inputs of supposed joystick values via lidar and image, and then gives a singular joystick output.
+Using a separate dataset, we concatenated these joystick output values, both LiDAR and Image, on a final network. We knew each subnetwork would be slightly off, and that it's hard otherwise to use both the types of inputs in one large network together. Thus, we created a neural network to essentially make weights via which based on a separate training data set, which goes through the subnetworks, creates inputs of supposed joystick values via lidar and image, and then gives a singular joystick output. The network is simple - comprised of a few dense layers.
 
 ### Getting Data
 
 In the data collection branch, you'll see that we have a tool for capturing images and recording the image timestamp in a text file, along with getting data from a joystick that is formatted with a timestamp. The LiDAR data is captured in close to the same way. This way, you can get thousands of instances of data just by driving around! 
-
-### Training
-
-To train the network, you just go into helperfunctions.py and the steernet python files and ensure that your paths to the directory with your images, LiDAR text files, joystick text files, etc. are correct. Then, you can edit train.sh, a script, to only run the steernet files you want to run. Then just enter ./train.sh in a terminal, and you should be good to go with training!
 
 #### Issues
 
