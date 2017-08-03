@@ -5,6 +5,9 @@
 * Project Summary
 * Table of Contents
 
+**[Quickstart](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Quickstart)**
+* Start auto mode
+
 **[Data](https://github.com/NVIDIA-Jetson/Formula1Epoch/wiki/Data)**
 * Data Collection
 * Our Data
