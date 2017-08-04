@@ -1,4 +1,9 @@
-Go to <> Branch, or the GPU Server you have with the appropriate files.
+Go to the binTrain Branch, or the GPU Server you have with the appropriate files.
+
+Download and un-Tar the tar file to get the array binaries for running the training using our previously formatted dataset:
+https://drive.google.com/file/d/0BykgWqid-lY8WFlIZnNVN3RTYlk/view?usp=sharing
+
+Move these files into the binTrain branch directly. Then, you can use our dataset by modifying the files as below.
 
 ### Training file structure
 - A folder of images called 'images'
