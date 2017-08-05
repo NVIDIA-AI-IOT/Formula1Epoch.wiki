@@ -66,8 +66,8 @@ Joy data is in "joydata.txt"
 
 Camera data is in the folder "camera":
 
-  timestamp.txt contains your image timestamps
-  the "images" folder contains all of your captured images
+timestamp.txt contains your image timestamps
+The "images" folder contains all of your captured images
 
 Lidar data is in the folder "lidar", in "lidar.txt"
 
