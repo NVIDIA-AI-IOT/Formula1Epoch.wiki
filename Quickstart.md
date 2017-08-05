@@ -44,7 +44,7 @@ To connect your controller, press the Logitech button in the top middle. Do this
 
 2. CD into the Formula1Epoch directory with `cd Formula1Epoch`
 
-3. Run the command `./runauto`. It may take up to two minutes to start moving. If nothing happens for a few minutes, see "Troubleshooting".
+3. Run the command `./runauto`. It may take up to two minutes to start moving. Errors **will ** show up, and those are fine. If nothing happens for a few minutes, see "Troubleshooting".
 
 Once the car starts moving, unplug all the wires and put it on the ground and watch as it drives autonomously.
 The default path is "left right left right" and so on, but can be changed by editing drive.py. For more information on editing drive.py, see the "navigation" page.
@@ -55,7 +55,7 @@ The default path is "left right left right" and so on, but can be changed by edi
 
 2. CD into the Formula1Epoch/datacollection directory with `cd Formula1Epoch/datacollection`
 
-3. Run the command `./collectdata`. It may take up to two minutes to start moving. If nothing happens for a few minutes, see "Troubleshooting".
+3. Run the command `./collectdata`. It may take up to two minutes to start moving. Errors **will ** show up, and those are fine. If nothing happens for a few minutes, see "Troubleshooting".
 
 Once the car starts moving, unplug all the wires and put it on the ground and drive.
 The default binding to the capture data button is the up button on the d-pad.
@@ -82,11 +82,6 @@ If your car does not run, there are a few things you can try to fix it:
 
 1. Charge the VESC. If the VESC charge drops below a certain voltage, the car will not run.
 
+2. Check the errors in the racecar terminal. If you see an error reading "could not open /dev/input/js0" mixed in with the white text near the beginning, you have not connected your controller. See step 4 of "Configuration".
+
 2. Reconfigure. See "configuration".
-***
-
-***
-
-***
-
-***
