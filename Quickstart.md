@@ -64,10 +64,13 @@ Once done collecting, the data you collected can be found in ~/Formula1Epoch/dat
 
 Joy data is in "joydata.txt"
 
+***
+
 Camera data is in the folder "camera":
 
-timestamp.txt contains your image timestamps
-The "images" folder contains all of your captured images
+timestamp.txt contains your image time stamps, while the "images" folder contains all of your captured images
+
+***
 
 Lidar data is in the folder "lidar", in "lidar.txt"
 
@@ -78,3 +81,10 @@ If your car does not run, there are a few things you can try to fix it:
 1. Charge the VESC. If the VESC charge drops below a certain voltage, the car will not run.
 
 2. Reconfigure. See "configuration".
+***
+
+***
+
+***
+
+***
