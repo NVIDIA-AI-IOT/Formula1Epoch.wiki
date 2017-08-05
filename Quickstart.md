@@ -68,7 +68,9 @@ Joy data is in "joydata.txt"
 
 Camera data is in the folder "camera":
 
-timestamp.txt contains your image time stamps, while the "images" folder contains all of your captured images
+timestamp.txt contains your image time stamps
+
+The "images" folder contains all of your captured images
 
 ***
 
